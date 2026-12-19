@@ -1,0 +1,12 @@
+CREATE TABLE IF NOT EXISTS Quotes (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    ticker TEXT,
+    price_cents INTEGER NOT NULL,
+    fetched_at  TEXT NOT NULL,
+    currency TEXT
+);
+
+CREATE TABLE IF NOT EXISTS TrackedStocks (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    ticker TEXT NOT NULL UNIQUE
+);
